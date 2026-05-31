@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 780" width="420" height="780" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <pattern id="wabg" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="#ECE5DD"/>
+      <circle cx="10" cy="10" r="1" fill="#D8D0C5" opacity="0.6"/>
+      <circle cx="40" cy="30" r="1" fill="#D8D0C5" opacity="0.5"/>
+      <circle cx="25" cy="50" r="0.8" fill="#D8D0C5" opacity="0.5"/>
+      <path d="M5 35 Q15 30 25 35" stroke="#D8D0C5" stroke-width="0.5" fill="none" opacity="0.3"/>
+    </pattern>
+    <filter id="bubbleShadow"><feDropShadow dx="0" dy="1" stdDeviation="0.8" flood-opacity="0.12"/></filter>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="420" height="780" fill="url(#wabg)"/>
+
+  <!-- Header WhatsApp -->
+  <rect x="0" y="0" width="420" height="64" fill="#075E54"/>
+  <text x="18" y="28" fill="white" font-size="13" opacity="0.85">&#8592;</text>
+  <circle cx="48" cy="32" r="16" fill="#E8590C"/>
+  <text x="48" y="37" text-anchor="middle" fill="white" font-size="13" font-weight="600">E</text>
+  <text x="76" y="30" fill="white" font-size="15" font-weight="600">ELYX &#x2022; Support</text>
+  <text x="76" y="46" fill="white" font-size="11" opacity="0.85">en ligne</text>
+  <text x="370" y="36" fill="white" font-size="16">&#8942;</text>
+  <text x="340" y="36" fill="white" font-size="14">&#128222;</text>
+
+  <!-- Badge date -->
+  <rect x="163" y="80" width="94" height="22" rx="11" fill="#E1F2FB" opacity="0.95"/>
+  <text x="210" y="95" text-anchor="middle" fill="#54656F" font-size="10" font-weight="500">AUJOURD'HUI</text>
+
+  <!-- Message 1 — cliente (gauche, blanc) -->
+  <g filter="url(#bubbleShadow)">
+    <path d="M18 118 Q14 118 14 124 L14 168 Q14 174 20 174 L252 174 Q258 174 258 168 L258 124 Q258 118 252 118 L24 118 L18 124 Z" fill="#FFFFFF"/>
+  </g>
+  <text x="24" y="135" fill="#111B21" font-size="12.5">Bonsoir, mon fils de 8 ans retient</text>
+  <text x="24" y="151" fill="#111B21" font-size="12.5">tellement mieux ses le&#231;ons depuis</text>
+  <text x="24" y="167" fill="#111B21" font-size="12.5">qu'on applique le guide &#128525;</text>
+  <text x="239" y="184" fill="#667781" font-size="9">19:04</text>
+
+  <!-- Message 2 — cliente (gauche) -->
+  <g filter="url(#bubbleShadow)">
+    <rect x="18" y="198" width="248" height="44" rx="8" fill="#FFFFFF"/>
+  </g>
+  <text x="24" y="216" fill="#111B21" font-size="12.5">Le chapitre 3 a tout chang&#233; pour lui.</text>
+  <text x="24" y="232" fill="#111B21" font-size="12.5">On le fait chaque soir maintenant &#128170;</text>
+  <text x="239" y="244" fill="#667781" font-size="9">19:05</text>
+
+  <!-- Message 3 — r&#233;ponse ELYX (droite, vert) -->
+  <g filter="url(#bubbleShadow)">
+    <path d="M402 260 Q406 260 406 266 L406 296 Q406 302 400 302 L186 302 Q180 302 180 296 L180 266 Q180 260 186 260 L396 260 L402 266 Z" fill="#D9FDD3"/>
+  </g>
+  <text x="190" y="278" fill="#111B21" font-size="12.5">C'est exactement &#231;a &#10024; Continue</text>
+  <text x="190" y="294" fill="#111B21" font-size="12.5">surtout, les r&#233;sultats s'acc&#233;l&#232;rent.</text>
+  <text x="378" y="314" fill="#667781" font-size="9">19:07 &#10003;&#10003;</text>
+
+  <!-- Message 4 — cliente (gauche) -->
+  <g filter="url(#bubbleShadow)">
+    <rect x="18" y="328" width="256" height="74" rx="8" fill="#FFFFFF"/>
+  </g>
+  <text x="24" y="346" fill="#111B21" font-size="12.5">Ma fille a eu sa meilleure note du</text>
+  <text x="24" y="362" fill="#111B21" font-size="12.5">trimestre !! Les exercices du guide</text>
+  <text x="24" y="378" fill="#111B21" font-size="12.5">marchent vraiment. J'arrive pas &#224;</text>
+  <text x="24" y="394" fill="#111B21" font-size="12.5">croire que c'est aussi rapide &#128557;</text>
+  <text x="247" y="405" fill="#667781" font-size="9">21:33</text>
+
+  <!-- Message 5 — autre cliente (gauche) -->
+  <g filter="url(#bubbleShadow)">
+    <path d="M18 422 Q14 422 14 428 L14 472 Q14 478 20 478 L258 478 Q264 478 264 472 L264 428 Q264 422 258 422 L24 422 L18 428 Z" fill="#FFFFFF"/>
+  </g>
+  <text x="24" y="440" fill="#111B21" font-size="12.5">Les 3&#160;500 FCFA c'est vraiment rien</text>
+  <text x="24" y="456" fill="#111B21" font-size="12.5">compar&#233; &#224; ce que &#231;a nous a apport&#233;.</text>
+  <text x="24" y="472" fill="#111B21" font-size="12.5">Vous devriez vendre bien plus cher &#10084;&#65039;</text>
+  <text x="245" y="485" fill="#667781" font-size="9">22:11</text>
+
+  <!-- Message 6 — r&#233;ponse ELYX (droite) -->
+  <g filter="url(#bubbleShadow)">
+    <rect x="192" y="500" width="214" height="44" rx="8" fill="#D9FDD3"/>
+  </g>
+  <text x="198" y="518" fill="#111B21" font-size="12.5">Merci du fond du c&#339;ur &#127800;</text>
+  <text x="198" y="534" fill="#111B21" font-size="12.5">C'est &#231;a qui nous motive chaque jour !</text>
+  <text x="378" y="546" fill="#667781" font-size="9">22:13 &#10003;&#10003;</text>
+
+  <!-- Message 7 — cliente (gauche) -->
+  <g filter="url(#bubbleShadow)">
+    <rect x="18" y="562" width="252" height="44" rx="8" fill="#FFFFFF"/>
+  </g>
+  <text x="24" y="580" fill="#111B21" font-size="12.5">J'ai recommand&#233; le guide &#224; 4 mamans</text>
+  <text x="24" y="596" fill="#111B21" font-size="12.5">de l'&#233;cole. Vraiment vous &#234;tes top &#10084;&#65039;</text>
+  <text x="243" y="608" fill="#667781" font-size="9">22:47</text>
+
+  <!-- Message 8 — vocal -->
+  <g filter="url(#bubbleShadow)">
+    <rect x="18" y="626" width="200" height="40" rx="20" fill="#FFFFFF"/>
+  </g>
+  <circle cx="38" cy="646" r="11" fill="#00A884"/>
+  <polygon points="35,641 35,651 43,646" fill="white"/>
+  <line x1="56" y1="646" x2="180" y2="646" stroke="#00A884" stroke-width="1.2" opacity="0.4"/>
+  <circle cx="80" cy="646" r="2" fill="#00A884"/>
+  <circle cx="110" cy="646" r="2" fill="#00A884" opacity="0.6"/>
+  <circle cx="140" cy="646" r="2" fill="#00A884" opacity="0.4"/>
+  <text x="190" y="650" fill="#667781" font-size="10">0:42</text>
+  <text x="200" y="678" fill="#667781" font-size="9">23:02</text>
+
+  <!-- Barre de saisie -->
+  <rect x="0" y="728" width="420" height="52" fill="#F0F2F5"/>
+  <rect x="12" y="740" width="340" height="32" rx="16" fill="white"/>
+  <text x="28" y="760" fill="#8696A0" font-size="12">Message</text>
+  <text x="328" y="760" fill="#8696A0" font-size="14">&#128522;</text>
+  <circle cx="380" cy="756" r="18" fill="#00A884"/>
+  <text x="380" y="761" text-anchor="middle" fill="white" font-size="14">&#127908;</text>
+</svg>
